@@ -32,9 +32,9 @@
 
 ## ⚡ About Me
 
-I am a passionate developer who loves building products that solve real-world problems. My core expertise lies in the **React/Next.js ecosystem**, but my curiosity has driven me deep into the world of **Artificial Intelligence**.
+I am a competent developer who loves building products that solve real-world problems. My core expertise lies in the **React/Next.js ecosystem**, but my curiosity has driven me deep into the world of **Artificial Intelligence**.
 
-- 🔭 I’m currently working on **[Project Name]** (A SaaS platform integrating LLMs).
+- 🔭 I’m currently working on **AI Chatbot** (A SaaS platform integrating LLMs).
 - 🌱 I’m currently learning **Deep Learning with PyTorch** and **Vector Embeddings**.
 - 👯 I’m looking to collaborate on **Open Source AI-wrapper tools**.
 - 💬 Ask me about **Next.js, TypeScript, LangChain, or RAG architectures**.
@@ -82,11 +82,11 @@ I am a passionate developer who loves building products that solve real-world pr
 
 ## 🚀 Featured Projects
 
-| Project                   | Description                                                                                  | Stack                                               |
-| :------------------------ | :------------------------------------------------------------------------------------------- | :-------------------------------------------------- |
-| **[AI Chat Assistant]**   | A chatbot application using RAG (Retrieval Augmented Generation) to chat with PDF documents. | `Next.js` `LangChain` `Pinecone` `OpenAI`           |
-| **[E-Commerce Platform]** | Full stack dashboard with predictive analytics for sales forecasting.                        | `TypeScript` `TRPC` `Python (FastAPI)` `PostgreSQL` |
-| **[Image Generator]**     | A text-to-image generator using Stable Diffusion API with a responsive UI.                   | `React` `Tailwind` `Hugging Face`                   |
+| Project                                | Description                                                                                  | Stack                                               |
+| :------------------------------------- | :------------------------------------------------------------------------------------------- | :-------------------------------------------------- |
+| **AI Chat Assistant**                  | A chatbot application using RAG (Retrieval Augmented Generation) to chat with PDF documents. | `Next.js` `LangChain` `Pinecone` `OpenAI`           |
+| **[E-Commerce Dashboard and Website]** | Full stack dashboard with predictive analytics for sales forecasting.                        | `TypeScript` `TRPC` `Python (FastAPI)` `PostgreSQL` |
+| **Live News Feed Website**             | A text-to-image generator using Stable Diffusion API with a responsive UI.                   | `React` `Tailwind` `Hugging Face`                   |
 
 <br />
 
