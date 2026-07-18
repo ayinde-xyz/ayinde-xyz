@@ -4,7 +4,7 @@
   
   <h3>Full Stack Web Developer (Next.js & TypeScript) | AI & Machine Learning Enthusiast | Medical Student</h3>
 
-<a href="ayindeabdulrahman.vercel.app"><strong>Explore my Portfolio »</strong></a>
+<a href="https://ayindeabdulrahman.vercel.app"><strong>Explore my Portfolio »</strong></a>
 <br />
 <br />
 
@@ -87,8 +87,8 @@ I am a competent developer who loves building products that solve real-world pro
 
 <div align="center">
   <!-- Replace 'your-username' with your actual GitHub username -->
-  <img src="https://github-readme-stats.vercel.app/api?username=ayinde-xyz&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Github Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ayinde-xyz&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top Languages" />
+  <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=ayinde-xyz&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Github Stats" />
+  <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=ayinde-xyz&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top Languages" />
 </div>
 
 <br />
